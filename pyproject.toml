@@ -1,0 +1,16 @@
+[project]
+name = "ibm-docs-mcp"
+version = "0.1.0"
+description = "MCP server for fetching content from GitHub Enterprise (github.ibm.com)"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

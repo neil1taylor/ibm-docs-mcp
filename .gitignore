@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+
+# Environment
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# Project-specific
+nrt.md
